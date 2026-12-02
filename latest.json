@@ -5,9 +5,9 @@
   "scenario_id": "baseline_50_50",
   "industry_status": "COMPLETE",
   "classification_status": "PARTIAL",
-  "sha256": "9dd4ff639ca33593569c7aee56975b7bfbb718691d60297a223b7b4c7e8a1206",
-  "git_blob_sha1": "8a28ccdf9f41423a64754e2d764c6e059a2f2846",
-  "bytes": 1858540,
+  "sha256": "14960c2a57b797eb3f3e21da68cea9694c188dc4b852804b1e6d0d1c15531fa0",
+  "git_blob_sha1": "999df23ae401c10af14643895817697c075115b3",
+  "bytes": 1858720,
   "content_protection": "PBKDF2-SHA256/AES-256-GCM",
-  "uploaded_at_utc": "2026-12-02T13:26:13.206Z"
+  "uploaded_at_utc": "2026-12-02T13:33:01.020Z"
 }
