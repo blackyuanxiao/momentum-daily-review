@@ -2,6 +2,13 @@
   "schema_version": "mom_i03_recent_reports_v1",
   "items": [
     {
+      "signal_date": "2026-12-22",
+      "path": "2026-12-22.html",
+      "git_blob_sha1": "9980f635f3cb47928bad96fdcb42f25e9ff1c25d",
+      "sha256": "0443f68e58c2e5277c793e231add1ee68e5f5273933d94e0070db157119e5d2c",
+      "bytes": 4557176
+    },
+    {
       "signal_date": "2026-12-21",
       "path": "2026-12-21.html",
       "git_blob_sha1": "9a82fc69af0d345d0853888b725dd7977a1d5192",
@@ -14,13 +21,6 @@
       "git_blob_sha1": "f88840b8455c755186fff41bcbbe3bcfdd60fe8d",
       "sha256": "7f7d964eca03701276e5b4108b66e4ad4a2fcc177b118c973787fa6bed0743aa",
       "bytes": 4295696
-    },
-    {
-      "signal_date": "2026-12-17",
-      "path": "2026-12-17.html",
-      "git_blob_sha1": "f7ad8a63fda733f5b1c9c36b73493dedbef8f074",
-      "sha256": "1b27081067834e93fa088d6203e6a091075ec2528e41da6102be57190619fad8",
-      "bytes": 4330204
     }
   ]
 }
