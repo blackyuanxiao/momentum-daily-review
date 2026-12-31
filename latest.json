@@ -1,13 +1,13 @@
 {
   "schema_version": "mom_i03_public_latest_v1",
-  "signal_date": "2026-12-30",
-  "label_date": "2026-12-30",
+  "signal_date": "2026-12-31",
+  "label_date": "2026-12-31",
   "scenario_id": "baseline_50_50",
   "industry_status": "COMPLETE",
   "classification_status": "PARTIAL",
-  "sha256": "b6a6b9ff7e59fafabd6377681dd7ef74594573dc189348fe15f7039d9b2b6bec",
-  "git_blob_sha1": "b1102b05045e51ae752d3b95379ee7b900f74ac7",
-  "bytes": 3024988,
+  "sha256": "01962cf21dd7703dafa6caf1dd9adcdaf28c17255d2056ad88b7c67cb6e29993",
+  "git_blob_sha1": "3217579499711b7c9ec6e1abbaa3a5c5da042c03",
+  "bytes": 2457644,
   "content_protection": "PBKDF2-SHA256/AES-256-GCM",
-  "uploaded_at_utc": "2026-12-30T08:54:39.036Z"
+  "uploaded_at_utc": "2026-12-31T08:50:20.790Z"
 }
